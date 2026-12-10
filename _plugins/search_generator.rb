@@ -16,17 +16,19 @@ module Jekyll
         }
       end
 
-      # Collect from latinismos
-      site.collections['latinismos'].docs.each do |doc|
+      # Collect from aforismos
+      site.collections['aforismos'].docs.each do |doc|
         entries << {
           "title" => doc.data['title'],
           "url" => doc.url,
           "content" => doc.content,
-          "collection" => "latinismos"
+          "collection" => "aforismos"
         }
       end
 
       # Write to search.json
+      FileUtils.mkdir_p(site.dest)
+      
       File.open(File.join(site.dest, 'search.json'), 'w') do |f|
         f.write(JSON.pretty_generate(entries))
       end
