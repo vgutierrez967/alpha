@@ -6,7 +6,7 @@ ramas: ["procesal"]
 
 definiciones:
 
-  - texto: "<span style='color:aqua;'><em><abbr title\"Jaime Galté\">Galté.</abbr></em></span> El derecho que se ocupa de las formas más o menos solemnes con que se proponen, discuten y resuelven las cuestiones que se someten a los tribunales."
+  - texto: "<em style='color:aqua;'><abbr title\"Jaime Galté\">Galté.</abbr></em> El derecho que se ocupa de las formas más o menos solemnes con que se proponen, discuten y resuelven las cuestiones que se someten a los tribunales."
 
   - texto: "<em style='color:aqua;'><abbr title\"Hugo Pereira Anabalón\">Anabalón.</abbr></em> La ciencia jurídica cuyo objeto es el estudio sistemático de las normas, principios e instituciones que regulan el ejercicio del poder jurisdiccional del Estado."
 

@@ -2,7 +2,7 @@
 layout: articulo
 title: "Introducción a este sitio"
 date: 2026-3-2
-author: "Admin"
+author: "Plinio"
 summary: "Explicación del proyecto y detalles importantes para uso y participación."
 ---
 ## Preámbulo
