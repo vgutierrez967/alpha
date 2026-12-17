@@ -2,13 +2,13 @@
 layout: lema
 title: "Contrato de prenda"
 ramas: ["civil"]
-latin: "<em>pignŏra</em>, plural de <em>pignus</em> (promesa o garantía), se vuelve en péñora, luego pendra, luego por metátesis prenda."
+latin: "<em>pignŏra</em>, plural de <em>pignus</em> (promesa o garantía), se vuelve en péñora, luego pendra, por metátesis prenda."
 
 definiciones:
 ### Cantidad ilimitada, ejemplos no necesarios
-  - texto: "<span style='color:aqua;'><em><abbr title\"Comisión de Lenguaje Claro PJUD\">pjud.</abbr></em></span> [Contrato](/lemas/contrato/) por el cual se entrega una [cosa mueble](/lemas/bien-mueble/) (autos, televisores, electrodomésticos, etc.) a un [acreedor](/lemas/acreedor/) para asegurar el pago de la deuda, dándole la facultad de venderla y de pagarse con lo que obtenga si el [deudor](/lemas/deudor/) no paga."
-  - texto: "<em style='color:aqua;'><abbr title\"Diccionario Panhispánico del Español Jurídico\">DPEJ.</abbr></em> [Contrato](/lemas/contrato/) qye da derecho al [acreedor](/lemas/acreedor/) para retener la cosa en su poder o en el de la tercera persona a quien hubiese sido entregada, hasta que se le pague el crédito."
-  - texto: "<em style='color:aqua;'><abbr title\"Artículo 2384 del Código Civil\">C.C.</abbr></em> Por el contrato de empeño o prenda se entrega una [cosa mueble](/lemas/bien-mueble/) a un [acreedor](/lemas/acreedor/) para la seguridad de su crédito. La cosa entregada se llama prenda."
+  - texto: "<span style='color:aqua;'><em><abbr title=\"Comisión de Lenguaje Claro PJUD\">pjud.</abbr></em></span> [Contrato](/lemas/contrato/) por el cual se entrega una [cosa mueble](/lemas/bien-mueble/) (autos, televisores, electrodomésticos, etc.) a un [acreedor](/lemas/acreedor/) para asegurar el pago de la deuda, dándole la facultad de venderla y de pagarse con lo que obtenga si el [deudor](/lemas/deudor/) no paga."
+  - texto: "<span style='color:aqua;'><em><abbr title\"Diccionario Panhispánico del Español Jurídico\">DPEJ.</abbr></em></span> [Contrato](/lemas/contrato/) que da derecho al [acreedor](/lemas/acreedor/) para retener la cosa en su poder o en el de la tercera persona a quien hubiese sido entregada, hasta que se le pague el crédito."
+  - texto: "<span style='color:aqua;'><em><abbr title\"Artículo 2384 del Código Civil\">C.C.</abbr></em></span> Por el contrato de empeño o prenda se entrega una [cosa mueble](/lemas/bien-mueble/) a un [acreedor](/lemas/acreedor/) para la seguridad de su crédito. La cosa entregada se llama prenda."
 
 
 relacionados:
