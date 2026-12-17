@@ -5,19 +5,12 @@ ramas: ["laboral","administrativo"]
 latin: "de <em>solidus</em>, moneda de oro sólida acuñada por el emperador Constantino I."
 
 definiciones:
-### Cantidad ilimitada, ejemplos no necesarios
-  - texto: "<span style='color:aqua;'><em><abbr title=\"Código del Trabajo art. 42 a)\">C.T.</abbr></em></span> Estipendio obligatorio y fijo, en dinero, pagado por períodos iguales, determinados en el [contrato](/lemas/contrato-individual-de-trabajo/), que recibe el [trabajador](/lemas/trabajador/) por la prestación de sus servicios en una [jornada ordinaria de trabajo](/lemas/jornada-de-trabajo/)."
-# - texto: "<em style='color:aqua;'>Desc.</em> Definición 2"
-#   ejemplos:
-#     - "Ejemplos bajo definición 2"
-# - texto: "<em style='color:aqua;'>Desc.</em> Definición sin ejemplos"
-
+  - texto: "<span style='color:aqua;'><em><abbr title=\"artículo 42 letra a) del Código del Trabajo\">C.T.</abbr></em></span> Estipendio obligatorio y fijo, en dinero, pagado por períodos iguales, determinados en el [contrato](/lemas/contrato-individual-de-trabajo/), que recibe el [trabajador](/lemas/trabajador/) por la prestación de sus servicios en una [jornada ordinaria de trabajo](/lemas/jornada-de-trabajo/)."
 
 relacionados:
-### Renderizan siempre al final, fichaje manual
   - title: "Contrato individual de trabajo"
     url: "/lemas/contrato-individual-de-trabajo/"
-    summary: "Convención por la cual el empleador y el trabajador se obligan recíprocamente, este a prestar servicios personales bajo dependencia y subordinación del empleador, y aquel a pagar por estos servicios una remuneración determinada"
+    summary: "Acuerdo por el cual un trabajador se obliga a prestar servicios personales para un empleador, a cambio de una remuneración determinada."
 
   - title: "Remuneración"
     url: "/lemas/remuneracion/"

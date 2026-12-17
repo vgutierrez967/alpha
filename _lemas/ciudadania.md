@@ -5,15 +5,11 @@ ramas: ["constitucional","civil"]
 latin: "<em>cīvitās</em>, ciudad, a su vez de la raíz indoeuropea ḱei-, asentarse"
 
 definiciones:
-
   - texto: "<span style='color:aqua;'><em><abbr title=\"enciclopedia-juridica.com\">E.J.</abbr></em></span> Calidad que posee el habitante de un determinado [Estado](/lemas/estado/) en virtud de la cual goza del efectivo ejercicio de los derechos políticos y soporta el cumplimiento de las obligaciones de igual naturaleza."
-
-  - texto: "<em style='color:aqua;'> RAE.</em> Cualidad y derecho de ciudadano."
-  
-  - texto: "<em style='color:aqua;'> RAE.</em> Conjunto de los ciudadanos de un pueblo o nación."
+  - texto: "<span style='color:aqua;'><em><abbr title=\"Diccionario de la Real Academia Española\">RAE.</abbr></em></span> Cualidad y derecho de ciudadano."
+  - texto: "<span style='color:aqua;'><em><abbr title=\"Diccionario de la Real Academia Española\">RAE.</abbr></em></span> Conjunto de los ciudadanos de un pueblo o nación."
 
 relacionados:
-
   - title: "Nacionalidad"
     url: "/lemas/nacionalidad/"
     summary: "Vínculo jurídico que liga a una persona con un Estado determinado."

@@ -1,0 +1,39 @@
+derechos-constitucionales (DDFF)
+estado-civil (adopcion)
+familia (adopcion)
+testamento (albacea)
+herencia (albacea)
+legado (albacea)
+matrimonio (AUC)
+conyuge (AUC)
+conviviente-civil 
+fianza (caucion)
+nacionalidad (ciudadania)
+persona (ciudadania)
+domicilio (ciudadania)
+derecho-natural (DDHH)
+principios-generales-del-derecho(derecho)
+despido-injustificado (despido)
+cese-de-convivencia (divorcio)
+bien-inmueble(hipoteca)
+doctrina (jurisprudencia)
+promulgacion (ley)
+derogacion (ley)
+ley-temporal (ley) *
+ley-transitoria (ley) *
+LIC (ley) *
+ley-ordinar ia (ley) *
+LOC (ley) *
+LQC (ley) *
+ley-de-presupuestos (ley) *
+ley-habilitante (ley) *
+ley-interpretativa (ley) *
+ley-marcial (ley) *
+ley-programatica (ley) *
+contrato (ley) B
+sentencia (ley) B
+pretension (proceso)
+jurisdiccion (proceso)
+lat/habeas-corpus (recurso-de-amparo)
+jornada-de-trabajo (remuneracion)
+CVDT (tratado-internacional)

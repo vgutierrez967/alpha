@@ -5,15 +5,9 @@ ramas: ["laboral"]
 latin: "de <em>tripaliare</em>, torturar, en referencia al <em>tripalium</em>, una herramienta utilizada con dicho fin"
 
 definiciones:
-### Cantidad ilimitada, ejemplos no necesarios
-  - texto: " <span style='color:aqua;'><em><abbr title=\"Código del Trabajo art. 3.o b)\">C.T.</abbr></em></span> Toda [persona natural](/lemas/persona-natural) que preste servicios personales intelectuales o materiales, bajo [dependencia](/lemas/dependencia/) o [subordinación](/lemas/subordinación/), y en virtud de un [contrato de trabajo](/lemas/contrato-individual-de-trabajo)."
-# - texto: "<em style='color:aqua;'>Desc.</em> Definición 2"
-#   ejemplos:
-#     - "Ejemplos bajo definición 2"
-# - texto: "<em style='color:aqua;'>Desc.</em> Definición sin ejemplos"
+  - texto: " <span style='color:aqua;'><em><abbr title=\"Artículo tercero, letra b) del Código del Trabajo\">C.T.</abbr></em></span> Toda [persona natural](/lemas/persona) que preste servicios personales intelectuales o materiales, bajo dependencia o subordinación, y en virtud de un [contrato de trabajo](/lemas/contrato-individual-de-trabajo)."
 
 relacionados:
-### Renderizan siempre al final, fichaje manual
   - title: "Empleador"
     url: "/lemas/empleador/"
     summary: "La persona natural o jurídica que utiliza los servicios intelectuales o materiales de una o más personas en virtud de un contrato de trabajo."
@@ -26,8 +20,3 @@ relacionados:
     url: "/lemas/empresa/"
     summary: "Toda organización de medios personales, materiales e inmateriales, ordenados bajo la dirección de un empleador, para el logro de fines económicos, sociales, culturales o benéficos, dotada de una individualidad legal determinada."
 ---
-
-<!-- Esta sección es opcional, simple texto en markdown
-### Lenguaje claro (pjud)
-
--->

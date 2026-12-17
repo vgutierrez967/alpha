@@ -2,22 +2,15 @@
 layout: lema
 title: "Remuneración"
 ramas: ["laboral","administrativo"]
-latin: "de <em>remuneratio, -ōnis</em>, recompensa; a su vez de <em>munus, muneris</em>, cargo u oficio."
+latin: "de <em>remuneratio y -ōnis</em>, recompensa; a su vez de <em>munus, muneris</em>, cargo u oficio."
 
 definiciones:
-### Cantidad ilimitada, ejemplos no necesarios
-  - texto: "<span style='color:aqua;'><em><abbr title=\"Código del Trabajo art. 41\">C.T.</abbr></em></span> Las contraprestaciones en dinero y las adicionales en especie avaluables en dinero que debe percibir el [trabajador](/lemas/trabajador/) del [empleador](/lemas/empleador/) por causa del [contrato de trabajo](/lemas/contrato-individual-de-trabajo/)."
-# - texto: "<em style='color:aqua;'>Desc.</em> Definición 2"
-#   ejemplos:
-#     - "Ejemplos bajo definición 2"
-# - texto: "<em style='color:aqua;'>Desc.</em> Definición sin ejemplos"
-
+  - texto: "<span style='color:aqua;'><em><abbr title=\"Artículo 41 del Código del Trabajo\">C.T.</abbr></em></span> Las contraprestaciones en dinero y las adicionales en especie avaluables en dinero que debe percibir el [trabajador](/lemas/trabajador/) del [empleador](/lemas/empleador/) por causa del [contrato de trabajo](/lemas/contrato-individual-de-trabajo/)."
 
 relacionados:
-
   - title: "Contrato individual de trabajo"
     url: "/lemas/contrato-individual-de-trabajo/"
-    summary: "Convención por la cual el empleador y el trabajador se obligan recíprocamente, este a prestar servicios personales bajo dependencia y subordinación del empleador, y aquel a pagar por estos servicios una remuneración determinada."
+    summary: "Acuerdo por el cual un trabajador se obliga a prestar servicios personales para un empleador, a cambio de una remuneración determinada."
 
   - title: "Sueldo"
     url: "/lemas/sueldo/"
@@ -27,8 +20,6 @@ relacionados:
     url: "/lemas/jornada-de-trabajo/"
     summary: "Tiempo durante el cual el trabajador debe prestar efectivamente sus servicios en conformidad al contrato."
 ---
-
-## Capítulo V Código del trabajo
 
 ### Es remuneración (art. 42)
 + [Sueldo, o sueldo base](/lemas/sueldo);
@@ -47,15 +38,15 @@ relacionados:
 + Indemnizaciones establecidas en el artículo 163.
 + Las demás que proceda pagar al extinguirse la relación contractual ni, en general, las devoluciones de gastos en que se incurra por causa del trabajo.
 
-## Tipos de remuneración
-### En dinero o especie
-De acuerdo con el art. 54 del <span title="Código del Trabajo">C.T.</span> las remuneraciones "se pagarán en moneda de curso legal" y solo tendrán carácter adicional o complementaria de las remuneraciones en dinero, de acuerdo a lo que establece <abbr title="Deberán señalarse también, en su caso, los beneficios adicionales que suministrará el empleador en forma de casa habitación, luz, combustible, alimento u otras prestaciones en especie o servicios"> el inciso segundo del art. 10</abbr>.
+### Tipos de remuneración
+#### En dinero o especie
+De acuerdo con el art. 54 del C.T. las remuneraciones "se pagarán en moneda de curso legal" y solo tendrán carácter adicional o complementaria de las remuneraciones en dinero, de acuerdo a lo que establece <abbr title="Deberán señalarse también, en su caso, los beneficios adicionales que suministrará el empleador en forma de casa habitación, luz, combustible, alimento u otras prestaciones en especie o servicios"> el inciso segundo del art. 10</abbr>.
 
-### Por unidad de tiempo o unidad de obra
+#### Por unidad de tiempo o unidad de obra
 + Por unidad de tiempo: se podrá fijar la remuneración por día, semana, quincena o mes, pero en ningún caso la unidad de tiempo excederá el mes.
 + Por unidad de obra: Su monto se regula acorde al número de unidades, piezas, medidas u obras producidas por el trabajador. Es admisible en algunas actividades y en relación con algunas tareas específicas.
 
-### Remuneración fija, variable y esporádica
+#### Remuneración fija, variable y esporádica
 + Fija: Es aquella que en forma periódica (semanal, quincenal, mensual) percibe el trabajador. Se caracteriza porque su monto se encuentra preestablecido en el contrato de trabajo.
 + Variable: Aquella cuyo pago queda subordinado al acaecimiento de determinados supuestos, ejemplo de esto son el sobresueldo, participación y gratificación.
 + Esporádica: Estipendio que se otorga especialmente con motivos de la celebración de ciertos acontecimientos, por ejemplo el aguinaldo.

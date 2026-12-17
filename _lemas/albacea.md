@@ -4,19 +4,18 @@ title: "Albacea"
 ramas: ["civil"]
 
 definiciones:
-
-  - texto: "<em style='color:aqua;'><abbr title=\"Comisión Lenguaje Claro\">pjud.</abbr></em> Persona que el [testador](/lemas/testador/) nombra para que cumpla lo que dispone el [testamento](/lemas/testamento/)."
-
-  - texto: "<span style='color:aqua;'><em><abbr title=\"Código Civil art. 1270\">C.C.</abbr></em></span> Ejecutores testamentarios o albaceas son aquellos a quienes el [testador](/lemas/testador/) da el encargo de hacer ejecutar sus disposiciones."
+  - texto: "<em style='color:aqua;'><abbr title=\"Comisión Lenguaje Claro PJUD\">pjud.</abbr></em> Persona que el [testador](/lemas/testador/) nombra para que cumpla lo que dispone el [testamento](/lemas/testamento/)."
+  - texto: "<span style='color:aqua;'><em><abbr title=\"Artículo 1270 del Código Civil\">C.C.</abbr></em></span> Ejecutores testamentarios o albaceas son aquellos a quienes el [testador](/lemas/testador/) da el encargo de hacer ejecutar sus disposiciones."
 
 relacionados:
-### Renderizan siempre al final, fichaje manual
   - title: "Testamento"
     url: "/lemas/testamento/"
     summary: "Acto más o menos solemne, en que una persona dispone del todo o de una parte de sus bienes para que tenga pleno efecto después de sus días."
+
   - title: "Herencia"
     url: "/lemas/herencia/"
     summary: "Asignación a título universal, todos los bienes, derechos y obligaciones transmisibles del difunto, o una cuota de estos."
+    
   - title: "Legado"
     url: "/lemas/legado/"
     summary: "Asignación a título particular, ya sea de especies o cuerpos ciertos o de especies indeterminadas de un mismo género."

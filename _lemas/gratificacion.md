@@ -1,22 +1,12 @@
 ---
 layout: lema
 title: "Gratificación"             ### Palabra o expresión
-ramas: ["laboral"]         ### Ramas, palabra única, separadas por comas
-###latin: "<em>dolorem, ipsum</em>"
+ramas: ["laboral"]
 
 definiciones:
-### Cantidad ilimitada, ejemplos no necesarios
-  - texto: "<span style='color:aqua;'><em><abbr title=\"Código del Trabajo art. 42, letra e)\">C.T.</abbr></em></span> La parte de utilidades con que el empleador beneficia el sueldo del trabajador."
-
-# - texto: "<em style='color:aqua;'>Desc.</em> Definición 2"
-
-#   ejemplos:
-#     - "Ejemplos bajo definición 2"
-
-# - texto: "<em style='color:aqua;'>Desc.</em> Definición sin ejemplos"
+  - texto: "<span style='color:aqua;'><em><abbr title=\"Artículo 42, letra e) del Código del Trabajo\">C.T.</abbr></em></span> La parte de utilidades con que el empleador beneficia el sueldo del trabajador."
 
 relacionados:
-### Renderizan siempre al final, fichaje manual
   - title: "Remuneración"
     url: "/lemas/remuneracion/"
     summary: "Las contraprestaciones en dinero y las adicionales en especies avaluables en dinero que debe percibir el trabajador del empleador por causa del contrato de trabajo."
@@ -30,7 +20,7 @@ relacionados:
     summary: "Estipendio obligatorio y fijo, en dinero, que recibe el trabajador por la prestación de sus servicios en una jornada ordinaria de trabajo."
 ---
 
-## Tipos de Gratificación
+### Tipos de Gratificación
 
 + Legal: De pago anual, correspondiente al 30% de las utilidades líquidas, queda eximido de la obligación el empleador que opte por abonar 25% de lo devengado en el ejercicio comercial mensualmente.
 + Convencional: Gratificación estipulada en los contratos individuales o instrumentos colectivos, existen 2 tipos:
